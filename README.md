@@ -120,7 +120,7 @@ Use the `-c` flag to set the number of parallel requests (default is 20).
 #### Subdomain Enumeration with a Custom Wordlist & Parallel Requests & Output File
 
 ```bash
-subextreme -w /path/to/wordlist.txt -d example.com -c 100 -o output.txt
+subextreme -w /path/to/wordlist.txt -d example.com -c 10 -o output.txt
 ```
 
 ---
